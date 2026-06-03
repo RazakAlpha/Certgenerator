@@ -1,0 +1,5 @@
+{
+  "name": "Transcript Generator",
+  "description": "A tool to batch generate student transcripts by overlaying JSON data onto a blank certificate template.",
+  "requestFramePermissions": []
+}
